@@ -1,11 +1,19 @@
 {
-  "id": "modes-release-v1",
-  "title": "New Modes Available!",
+  "_comment": "Change 'id' every time you want users to see a new notification",
+  "id": "modes-release-v3",
+  "title": "Welcome to Ai Engine!",
   "description": "Try out our newly released modes right inside the app.",
-  "imageUrl": "https://raw.githubusercontent.com/RohitPawar001/app-announcements/main/pexels-loudpose-15685014.jpg",
   "highlights": [
     "New Agent Mode for faster workflows",
-    "Improved Plan Mode"
+    "Improved Plan Mode",
+    "Faster response times"
   ],
-  "ctaText": "Try Now"
+  "imageUrl": "https://raw.githubusercontent.com/RohitPawar001/app-announcements/main/Gemini_Generated_Image_1v3wmn1v3wmn1v3w.png",
+  "imagePosition": "top",
+  "links": [
+    { "label": "Learn More", "url": "https://i1xi.com" }
+  ],
+  "ctaText": "Try Now",
+  "ctaUrl": "https://i1xi.com",
+  "_showDismiss": true
 }
