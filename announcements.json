@@ -1,6 +1,6 @@
 {
   "_comment": "Change 'id' every time you want users to see a new notification",
-  "id": "modes-release-56",
+  "id": "trail-56",
   "title": "Welcome to Ai Engine!",
   "description": "Try out our newly released modes right inside the app.",
   "highlights": [
@@ -8,7 +8,7 @@
     "Improved Plan Mode",
     "Faster response times"
   ],
-  "imageUrl": "https://raw.githubusercontent.com/RohitPawar001/app-announcements/main/Gemini_Generated_Image_1v3wmn1v3wmn1v3w.png",
+  "imageUrl": "https://raw.githubusercontent.com/RohitPawar001/app-announcements/main/pexels-celine-3776818-30062652.jpg",
   "imagePosition": "top",
   "links": [
     { "label": "Learn More", "url": "https://i1xi.com" }
