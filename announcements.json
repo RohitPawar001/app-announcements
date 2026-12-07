@@ -1,6 +1,6 @@
 {
   "_comment": "Change 'id' every time you want users to see a new notification",
-  "id": "trail-7877785",
+  "id": "trail-77785",
   "title": "Welcome to Ai Engine!",
   "description": "Try out our newly released modes right inside the app.",
   "_highlights": [
@@ -8,7 +8,7 @@
     "Improved Plan Mode",
     "Faster response times"
   ],
-  "imageUrl": "https://raw.githubusercontent.com/RohitPawar001/app-announcements/main/pexels-steve-29463244.jpg",
+  "imageUrl": "https://raw.githubusercontent.com/RohitPawar001/app-announcements/main/pexels-fangyuanzhiwai-24196087.jpg",
   "imagePosition": "top",
   "links": [
     { "label": "Learn More", "url": "https://i1xi.com" }
